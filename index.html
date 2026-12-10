@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amora Travel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container header__inner">
+
+        <a class="logo" href="#">
+            <img src="img/logo_dark.webp" alt="Amora Travel">
+        </a>
+
+        <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open navigation menu">
+
+        <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+            <span></span>
+        </label>
+        
+        <nav class="nav">
+            <ul class="menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#trips">Trips</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a class="btn btn--primary header__btn" href="#plan-trip">Plan Your Trip</a>
+
+    </div>
+</header>
+
+    <main>
+
+<section class="hero">
+
+        <video class="hero__video" autoplay muted loop playsinline
+           poster="img/hero.webp">
+        <source src="video/amora-hero.mp4" type="video/mp4">
+    </video>
+
+    <div class="container hero__inner">
+
+        <div class="hero__text">
+            <p class="hero__eyebrow">ROMANTIC ESCAPES</p>
+
+            <h1>Journeys Made for Two</h1>
+
+            <p class="hero__description">
+                Explore new places, share unforgettable moments
+                and enjoy every journey together.
+            </p>
+
+            <div class="hero__action">
+                <a class="btn btn--primary" href="#destinations">
+                    Choose Your Journey
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="destinations" id="destinations">
+    <div class="container">
+
+        <h2>Where Love Takes You</h2>
+
+        <p class="destinations__intro">
+            From sun-soaked islands to charming cities, discover places made for unforgettable moments together.
+        </p>
+
+        <div class="destination-cards">
+
+            <article class="card destination-card">
+                <h3 class="card__title">Maldives</h3>
+                <p>From $6,500 per couple</p>
+                <p>7 nights</p>
+                <p>Includes flights, transfers, 5★ stay, selected meals and romantic experiences.</p>
+            </article>
+
+            <article class="card destination-card">
+                <h3 class="card__title">Cappadocia</h3>
+                <p>From $2,600 per couple</p>
+                <p>4 nights</p>
+                <p>Includes flights, transfers, 5★ cave hotel, hot air balloon flight and romantic dinner.</p>
+            </article>
+
+            <article class="card destination-card">
+                <h3 class="card__title">Lake Como</h3>
+                <p>From $4,200 per couple</p>
+                <p>5 nights</p>
+                <p>Includes flights, private transfers, 5★ hotel, breakfast, private boat tour.</p>
+            </article>
+
+        </div>
+
+        <h3 class="destinations__question">Can’t find your perfect destination?</h3>
+
+        <p class="destinations__text">
+            Tell us where you’d love to go, and we’ll create a personalized romantic journey just for you.
+        </p>
+
+        <a class="btn btn--primary destinations__btn" href="#plan-trip">Create My Trip</a>
+
+    </div>
+</section>
+
+        <section class="trips" id="trips">
+    <div class="container">
+
+        <h2>Choose Your Kind of Escape</h2>
+
+        <p class="trips__intro">
+            Find the kind of journey that matches the way you want
+            to spend your time together.
+        </p>
+
+        <div class="cards trips__cards">
+
+            <article class="card trip-card">
+                <h3 class="card__title">Honeymoon</h3>
+                <p>
+                    A private and meaningful escape after the wedding,
+                    created for couples to slow down, celebrate their new
+                    beginning and enjoy time together.
+                </p>
+                <p class="card__detail trip-card__nights">7–10 nights</p>
+                <p>Includes: Welcome gift · Romantic dinner · Late check-out</p>
+            </article>
+
+            <article class="card trip-card">
+                <h3 class="card__title">Romantic Weekend</h3>
+                <p>
+                    A short escape from everyday routine, designed for couples
+                    who want a few easy days away and more time together.
+                </p>
+                <p class="card__detail trip-card__nights">2–3 nights</p>
+                <p>Includes: Breakfast · Convenient stay · Late check-out</p>
+            </article>
+
+        </div>
+
+        <div class="cards trips__cards">
+
+            <article class="card trip-card">
+                <h3 class="card__title">Anniversary Escape</h3>
+                <p>
+                    A special journey created to celebrate your story together
+                    and make an important milestone feel personal and memorable.
+                </p>
+                <p class="card__detail trip-card__nights">4–6 nights</p>
+                <p>Includes: Anniversary welcome · Special dinner · Personalized details</p>
+            </article>
+
+            <article class="card trip-card">
+                <h3 class="card__title">Slow Journey</h3>
+                <p>
+                    A calm and unhurried journey for couples who want to switch off,
+                    slow down and enjoy each other’s company without a busy schedule.
+                </p>
+                <p class="card__detail trip-card__nights">5–7 nights</p>
+                <p>Includes: Peaceful stay · Flexible itinerary · Selected meals</p>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+        <section class="reviews" id="reviews">
+    <div class="container">
+
+        <h2>Stories From Our Couples</h2>
+
+        <p class="reviews__intro">
+            Real journeys, meaningful moments and memories shared by couples
+            who travelled with Amora.
+        </p>
+
+        <div class="cards">
+
+            <article class="card review-card">
+                <div class="review-card__header">
+                    <img class="review-card__portrait" src="img/review-maldives.webp" alt="" width="64" height="64" loading="lazy">
+                    <div>
+                        <h3 class="card__title">Emma & Daniel</h3>
+                        <p class="review-card__type">Honeymoon</p>
+                    </div>
+                </div>
+                <p class="review-card__rating" aria-label="5 out of 5 stars">★★★★★</p>
+                <p class="review-card__quote">“Everything felt effortless from the moment we arrived.”</p>
+                <p>The little details made our honeymoon feel truly special. Everything was carefully planned, so we could simply relax and enjoy the experience together.</p>
+                <div class="review-card__meta">
+                    <span>MALDIVES</span>
+                    <span>JUNE 2026</span>
+                </div>
+            </article>
+
+            <article class="card review-card">
+                <div class="review-card__header">
+                    <img class="review-card__portrait" src="img/review-paris.webp" alt="" width="64" height="64" loading="lazy">
+                    <div>
+                        <h3 class="card__title">Sophie & Mark</h3>
+                        <p class="review-card__type">Anniversary Escape</p>
+                    </div>
+                </div>
+                <p class="review-card__rating" aria-label="5 out of 5 stars">★★★★★</p>
+                <p class="review-card__quote">“It felt like the whole journey was created just for us.”</p>
+                <p>Every detail made our anniversary feel special, from the hotel to the little surprises along the way. We could simply enjoy the city and each other without worrying about the planning.</p>
+                <div class="review-card__meta">
+                    <span>PARIS</span>
+                    <span>SEPTEMBER 2025</span>
+                </div>
+            </article>
+
+            <article class="card review-card">
+                <div class="review-card__header">
+                    <img class="review-card__portrait" src="img/review-santorini.webp" alt="" width="64" height="64" loading="lazy">
+                    <div>
+                        <h3 class="card__title">Olivia & James</h3>
+                        <p class="review-card__type">Romantic Weekend</p>
+                    </div>
+                </div>
+                <p class="review-card__rating" aria-label="5 out of 5 stars">★★★★★</p>
+                <p class="review-card__quote">“It was the perfect weekend. Spend time together and take a break from everyday life.”</p>
+                <p>Everything was beautifully organized, giving us time to slow down, explore at our own pace and enjoy a few unforgettable days together.</p>
+                <div class="review-card__meta">
+                    <span>SANTORINI</span>
+                    <span>MAY 2025</span>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="pricing" id="pricing">
+    <div class="container">
+        <h2 class="pricing__title">Trip Prices</h2>
+        <div class="pricing__grid">
+            <article class="plan">
+                <h3 class="plan__name">Maldives</h3>
+                <p class="plan__price">From <strong>$6,500</strong></p>
+                <ul class="plan__list">
+                    <li>7 nights</li>
+                    <li>Beach escape</li>
+                    <li>Price per couple</li>
+                </ul>
+                <a class="btn btn--ghost plan__btn" href="#plan-trip">Plan a Maldives Trip</a>
+            </article>
+            <article class="plan plan--featured">
+                <span class="plan__badge">Featured trip</span>
+                <h3 class="plan__name">Paris</h3>
+                <p class="plan__price">From <strong>$2,600</strong></p>
+                <ul class="plan__list">
+                    <li>4 nights</li>
+                    <li>Cave landscapes</li>
+                    <li>Romantic getaway</li>
+                    <li>Price per couple</li>
+                </ul>
+                <a class="btn btn--accent plan__btn" href="#plan-trip">Plan a Paris Trip</a>
+            </article>
+            <article class="plan">
+                <h3 class="plan__name">Santorini</h3>
+                <p class="plan__price">From <strong>$4,200</strong></p>
+                <ul class="plan__list">
+                    <li>5 nights</li>
+                    <li>Lakeside escape</li>
+                    <li>Price per couple</li>
+                </ul>
+                <a class="btn btn--ghost plan__btn" href="#plan-trip">Plan a Santorini Trip</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="plan-trip" id="plan-trip">
+    <div class="container">
+
+        <h2>Plan Your Perfect Journey</h2>
+
+        <p class="plan-trip__text">
+            Share a few details with us, and we’ll create a romantic trip designed around you.
+        </p>
+
+        <div class="plan-trip__content">
+
+            <form class="plan-trip__form" action="https://formspree.io/f/mvkaqywp" method="post">
+                <fieldset class="plan-trip__fields">
+                    <legend>Trip details</legend>
+
+                    <div>
+                        <label for="trip-type">Trip Type</label>
+                        <select id="trip-type" name="trip_type" required>
+                            <option value="" disabled selected>Select trip type</option>
+                            <option>Honeymoon</option>
+                            <option>Romantic Weekend</option>
+                            <option>Anniversary Escape</option>
+                            <option>Slow Journey</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="trip-name">Full Name</label>
+                        <input type="text" id="trip-name" name="full_name" autocomplete="name"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div>
+                        <label for="trip-destination">Preferred Destination</label>
+                        <input type="text" id="trip-destination" name="destination"
+                            placeholder="Where would you like to go?">
+                    </div>
+
+                    <div>
+                        <label for="trip-email">Email Address</label>
+                        <input type="email" id="trip-email" name="email" autocomplete="email"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div>
+                        <label for="trip-phone">Phone Number</label>
+                        <input type="tel" id="trip-phone" name="phone" autocomplete="tel"
+                            placeholder="+380..." pattern="\+?[0-9]{10,13}"
+                            title="Enter 10 to 13 digits, optionally starting with +">
+                    </div>
+
+                    <div>
+                        <label for="trip-budget">Budget</label>
+                        <select id="trip-budget" name="budget">
+                            <option value="" selected>Select your budget</option>
+                            <option>Under $2,600</option>
+                            <option>$2,600–$4,199</option>
+                            <option>$4,200–$6,499</option>
+                            <option>$6,500 and above</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="trip-departure">Departure Date</label>
+                        <input type="date" id="trip-departure" name="departure_date">
+                    </div>
+
+                    <div>
+                        <label for="trip-return">Return Date</label>
+                        <input type="date" id="trip-return" name="return_date">
+                    </div>
+
+                    <div>
+                        <label for="trip-messenger">Preferred Messenger</label>
+                        <select id="trip-messenger" name="messenger">
+                            <option value="" selected>Select messenger</option>
+                            <option>Instagram</option>
+                            <option>Facebook Messenger</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn--primary plan-trip__submit" type="submit">Plan My Trip</button>
+                </fieldset>
+            </form>
+
+            <div class="plan-trip__info">
+
+                <h3>What happens next?</h3>
+
+                <ol class="plan-trip__steps">
+                    <li>
+                        <strong>Share your trip details</strong>
+                        <p>Tell us where you’d like to go, your preferred dates and the type of journey you have in mind.</p>
+                    </li>
+                    <li>
+                        <strong>We create your personalized plan</strong>
+                        <p>We’ll design a romantic trip based on your preferences, budget and travel style.</p>
+                    </li>
+                    <li>
+                        <strong>Review your journey</strong>
+                        <p>You’ll receive a personalized proposal and can adjust the details before booking.</p>
+                    </li>
+                </ol>
+
+                <div class="plan-trip__note">
+                    <h3>Good to know</h3>
+                    <p>
+                        You don’t need to know every detail yet. 
+                        Even a destination idea or preferred travel style 
+                        is enough for us to start planning.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="container contact__inner">
+
+        <div class="contact__about">
+            <img src="img/logo_white.webp"
+                alt="Amora Travel"
+                loading="lazy">
+
+            <p>
+                Romantic journeys designed for two, created with care,
+                comfort and unforgettable moments in mind.
+            </p>
+
+            <p>Instagram · Facebook</p>
+        </div>
+
+        <div class="contact__links">
+            <h3>Quick Links</h3>
+
+            <p>Home</p>
+            <p>Destinations</p>
+            <p>Trips</p>
+            <p>Reviews</p>
+            <p>Plan Your Trip</p>
+        </div>
+
+        <div class="contact__info">
+            <h3>Get in Touch</h3>
+
+            <p>hello@amoratravel.com</p>
+            <p>+380 00 000 00 00</p>
+            <p>12 Shevchenka Avenue, Lviv, Ukraine</p>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer__inner">
+
+        <p>© 2026 Amora Travel. All rights reserved.</p>
+
+        <p>Privacy Policy · Terms of Service</p>
+
+    </div>
+
+    <p class="footer__author">
+        Designed and developed by Renata Misko
+    </p>
+</footer>
+
+</body>
+
+</html>
